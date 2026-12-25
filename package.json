@@ -7,21 +7,28 @@
     "zod": "^3.23.8"
   },
   "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261019.1",
+    "@opennextjs/cloudflare": "^1.20.12",
     "@tailwindcss/postcss": "^4.0.0",
     "@types/node": "^22.0.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "tailwindcss": "^4.0.0",
-    "typescript": "^5.6.0"
+    "typescript": "^5.6.0",
+    "wrangler": "^4.151.3"
   },
   "name": "bayoudry-water-damage",
   "private": true,
   "scripts": {
     "audit:seo": "node scripts/seo-audit.mjs",
-    "build": "next build",
+    "build": "opennextjs-cloudflare build && node scripts/clean-opennext-cache.mjs",
+    "build:worker": "opennextjs-cloudflare build && node scripts/clean-opennext-cache.mjs",
+    "build:next": "next build",
+    "deploy": "opennextjs-cloudflare deploy",
     "dev": "next dev",
     "icons": "node scripts/make-icons.mjs",
     "indexnow": "node scripts/indexnow.mjs",
+    "preview": "opennextjs-cloudflare preview",
     "start": "next start",
     "typecheck": "tsc --noEmit"
   },
