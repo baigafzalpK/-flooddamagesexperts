@@ -45,6 +45,16 @@ export default function PrivacyPage() {
           Tag Manager only when configured. You can clear site data in your
           browser at any time.
         </p>
+        <h2>Advertising cookies</h2>
+        <p>
+          This site uses Google AdSense to display advertising. Google and its
+          partners may use cookies, including the DoubleClick cookie, to serve
+          ads based on your prior visits to this and other websites. You can opt
+          out of personalized advertising in Google Ads Settings
+          (adssettings.google.com) or at aboutads.info. Third-party vendors,
+          including Google, use cookies to serve ads based on your prior visits
+          to this website.
+        </p>
         <h2>Your choices</h2>
         <p>
           To access, correct or delete your information, contact us
