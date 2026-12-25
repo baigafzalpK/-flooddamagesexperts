@@ -6,7 +6,7 @@ import { site } from "@/content/site";
 import { track } from "@/lib/analytics";
 
 export function CtaBand({
-  title = "Ready for a fresh coat?",
+  title = "Ready to get your home dry again?",
   lede = "Tell us what you're dealing with. An independent restoration contractor will follow up with a clear written plan.",
 }: {
   title?: string;
