@@ -41,14 +41,14 @@ export default function ServicesHubPage() {
       <section className="bg-pine">
         <div className="container-x py-14">
           <Breadcrumbs items={[{ name: "Home", href: routes.home() }, { name: "Services" }]} />
-          <p className="eyebrow-light mt-2">Dallas–Fort Worth</p>
+          <p className="eyebrow-light mt-2">Water damage services</p>
           <h1 className="mt-2 max-w-3xl font-serif text-4xl font-semibold text-white text-balance sm:text-5xl">
             Cleanup services, explained plainly
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-white/85">
             What each service includes, how specialists do the work, and what
             affects the price — so you know what you&apos;re buying before
-            anyone picks up a brush.
+            any work begins.
           </p>
         </div>
       </section>
