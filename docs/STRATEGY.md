@@ -1,4 +1,4 @@
-# Strategy — BayouDry Restoration (Houston, TX)
+# Strategy — Flood Damages Experts (Houston, TX)
 
 ## Niche & model (LeadSmart coverage data, 2026-10-13)
 
@@ -27,9 +27,9 @@ Top states by avg payout vs coverage (Water Damage):
 
 ## Brand
 
-- **Brand:** **BayouDry Restoration** (short: BayouDry). Houston-bayou local flavor, original, no clash with majors (Servpro, ServiceMaster, BELFOR, PuroClean, Paul Davis, 1-800-WATER-DAMAGE).
-- **Domain:** `bayoudry.com` — RDAP 404 (unregistered) on 2026-10-13, verified via rdap.verisign.com. **NOT purchased.** USPTO Class 37 + Texas entity checks still required before launch.
-- **Business model:** call brand for LeadSmart buyers. Independent licensed water-damage restoration contractors answer and do the work. Never claim BayouDry's own crews, trucks, licenses, or offices.
+- **Brand:** **Flood Damages Experts** (short: Flood Damages Experts). Houston-bayou local flavor, original, no clash with majors (Servpro, ServiceMaster, BELFOR, PuroClean, Paul Davis, 1-800-WATER-DAMAGE).
+- **Domain:** `flooddamagesexperts.com` — live on Cloudflare (apex canonical, www redirects to apex).
+- **Business model:** call brand for LeadSmart buyers. Independent licensed water-damage restoration contractors answer and do the work. Never claim Flood Damages Experts's own crews, trucks, licenses, or offices.
 - **Positioning:** urgent but calm. Water callers are mid-crisis (active leak, flooded home) — copy leads with what to do in the next 10 minutes, then the process. Plain-spoken, no scare tactics.
 - **Temporary phone:** **(713) 555-0148** / +17135550148 — fictional 555-01xx range; replace with the LeadSmart number before launch.
 
@@ -86,14 +86,14 @@ Top states by avg payout vs coverage (Water Damage):
 - No scare tactics, no invented timelines ("we'll be there in 30 minutes"), no dollar figures in cost content (factors only).
 - Mold content: describe the remediation process; never diagnose health effects — point to professionals.
 - Insurance content: explain documentation and typical process; never promise coverage.
-- Same call-brand disclosure as the other sites: the contractor you choose does the work; BayouDry doesn't set prices or take payments. Disclosure in footer, form consent, Terms, Privacy, llms.txt.
+- Same call-brand disclosure as the other sites: the contractor you choose does the work; Flood Damages Experts doesn't set prices or take payments. Disclosure in footer, form consent, Terms, Privacy, llms.txt.
 
 ## Launch blockers
 
-- Purchase/configure bayoudry.com + DNS/HTTPS.
+- Domain/DNS/HTTPS configured on Cloudflare (done).
 - Replace (713) 555-0148 with the LeadSmart number.
 - Configure LEAD_WEBHOOK_URL + secret (or DB delivery); serverless rate limiting.
-- USPTO Class 37 / Texas entity review for "BayouDry Restoration".
+- USPTO Class 37 / Texas entity review for "Flood Damages Experts".
 - Legal review of Privacy/Terms/SMS wording.
 - GTM/GA4/Ads/Consent Mode; Search Console/Bing; sitemap submission; IndexNow.
 - Real reviews only — never fabricate.

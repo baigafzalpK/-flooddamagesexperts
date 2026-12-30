@@ -1,10 +1,10 @@
-# BayouDry Restoration — SEO
+# Flood Damages Experts — SEO
 
 ## Intent map
 
 | Intent | Page |
 |---|---|
-| brand / metro ("bayoudry", "water damage restoration houston") | home |
+| brand / metro ("flood damages experts", "water damage restoration houston") | home |
 | "water damage {city}" / "flood cleanup {city}" | city page |
 | service ("burst pipe repair houston", "mold remediation houston") | service page |
 | problem ("ceiling water stain", "musty smell after leak") | guide / problem finder |
@@ -26,12 +26,12 @@ slab-on-grade, 2021 Uri freeze).
 - Sitemaps: `/sitemap.xml` index → pages/services/locations/guides.
   `lastmod` from content dates, never build time.
 - robots.ts: production allows all except `/api/`, `/thank-you/`, tracking
-  params; sitemap at `https://bayoudry.com/sitemap.xml`. Non-production
+  params; sitemap at `https://flooddamagesexperts.com/sitemap.xml`. Non-production
   disallows all.
 
 ## Schema graph
 
-- Sitewide: `Organization` (NOT a restoration contractor — BayouDry is a
+- Sitewide: `Organization` (NOT a restoration contractor — Flood Damages Experts is a
   referral/call brand connecting property owners with independent
   restoration contractors) + `WebSite` + city `Place` nodes + `Service`
   catalog entries with `broker` → org.
@@ -58,7 +58,7 @@ slab-on-grade, 2021 Uri freeze).
 
 ## Faster indexing
 
-- Canonical apex (`https://bayoudry.com`), single-hop www 308s
+- Canonical apex (`https://flooddamagesexperts.com`), single-hop www 308s
   (host-level). Honest sitemap lastmod.
 - IndexNow after deploy (`npm run indexnow`); Search Console Domain
   property + sitemap + URL Inspection for key pages. Google doesn't use
