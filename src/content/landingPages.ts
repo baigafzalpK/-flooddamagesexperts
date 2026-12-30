@@ -1,9 +1,9 @@
 import type { LandingPage } from "./types";
 
 /**
- * PPC landing pages for BayouDry Restoration (Houston, TX).
+ * PPC landing pages for Flood Damages Experts (Houston, TX).
  * Call-brand compliant: copy describes what the independent contractor
- * does and what to expect, and never claims BayouDry's own crews, trucks,
+ * does and what to expect, and never claims Flood Damages Experts's own crews, trucks,
  * offices, licenses, or reviews. No guaranteed response times, no dollar
  * figures, no coverage promises. Call-first emphasis throughout.
  */
@@ -32,7 +32,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         q: "Who sets the price?",
-        a: "The independent contractor does — BayouDry doesn't set prices or take payments. The contractor inspects the damage, maps the moisture, and gives you a written line-item estimate. You pay the contractor directly, and only for work you approve.",
+        a: "The independent contractor does — Flood Damages Experts doesn't set prices or take payments. The contractor inspects the damage, maps the moisture, and gives you a written line-item estimate. You pay the contractor directly, and only for work you approve.",
       },
     ],
     kwWhitelist: [

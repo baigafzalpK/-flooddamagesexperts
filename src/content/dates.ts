@@ -3,7 +3,7 @@
  * Used for sitemap lastmod and on-page "Updated" labels.
  */
 export const contentDates = {
-  services: "2026-10-13",
-  locations: "2026-10-13",
-  guides: "2026-10-13",
+  services: "2026-12-30",
+  locations: "2026-12-30",
+  guides: "2026-12-30",
 };

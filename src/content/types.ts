@@ -1,5 +1,5 @@
 /**
- * Content model for BrushWell Painting.
+ * Content model for Flood Damages Experts.
  * ALL business content is typed data here — the "CMS".
  * Mirrors prisma/schema.prisma for a later move to a database.
  */
@@ -89,6 +89,8 @@ export interface ArticleSection {
   heading: string;
   body: string[];
   list?: string[];
+  /** Optional factor/comparison table (no dollar figures — factors only). */
+  table?: { headers: string[]; rows: string[][] };
 }
 
 export interface Article {

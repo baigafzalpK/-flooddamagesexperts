@@ -42,13 +42,13 @@ export const services: Service[] = [
     status: "PUBLISHED",
     seoTitle: "Emergency Water Extraction in Houston",
     metaDescription:
-      "Emergency water extraction in Houston for burst pipes, floods, and storm damage. BayouDry connects you with a local restoration contractor for rapid response.",
+      "Emergency water extraction in Houston for burst pipes, floods, and storm damage. Flood Damages Experts connects you with a local restoration contractor for rapid response.",
     h1: "Emergency Water Extraction in Houston",
     answer:
       "Emergency water extraction is the rapid removal of standing water from a home or business using professional pumps and extractors. When water is actively spreading — from a burst pipe, a failed water heater, or storm intrusion — your restoration contractor removes the water first, because every hour of standing water means deeper damage to floors, walls, and belongings.",
     intro: [
       "Water does not wait in Houston. A supply line lets go in a Heights bungalow, a water heater fails in a Katy garage, or a tropical storm pushes water under the doors — and on flat ground over expansive clay soil, it has nowhere to drain. It sits, spreads, and soaks into everything it touches.",
-      "BayouDry connects you with a local restoration contractor who treats extraction as the emergency it is: standing water comes out with professional-grade equipment, the source gets identified and stopped, and moisture mapping begins so the drying that follows targets the real problem. Extraction always comes before drying and repair — nothing else works until the water is out.",
+      "Flood Damages Experts connects you with a local restoration contractor who treats extraction as the emergency it is: standing water comes out with professional-grade equipment, the source gets identified and stopped, and moisture mapping begins so the drying that follows targets the real problem. Extraction always comes before drying and repair — nothing else works until the water is out.",
     ],
     signs: [
       {
@@ -127,7 +127,7 @@ export const services: Service[] = [
         a: "Extraction is step one. Your contractor then maps moisture with meters, sets up air movers and dehumidifiers, and removes materials that cannot be saved — the full drying process follows.",
       },
     ],
-    related: ["flood-damage-cleanup", "burst-pipe-water-damage", "structural-drying-dehumidification", "moisture-detection-inspection"],
+    related: ["emergency-water-removal", "flood-damage-cleanup", "burst-pipe-water-damage", "structural-drying-dehumidification"],
     timelineOptions: TIMELINE_URGENT,
     photo: "/photos/emergency-water-extraction.jpg",
     updated: "2026-10-13",
@@ -139,13 +139,13 @@ export const services: Service[] = [
     status: "PUBLISHED",
     seoTitle: "Flood Damage Cleanup in Houston",
     metaDescription:
-      "Flood damage cleanup in Houston after hurricanes, tropical storms, and bayou flooding. BayouDry connects you with a local contractor for extraction and drying.",
+      "Flood damage cleanup in Houston after hurricanes, tropical storms, and bayou flooding. Flood Damages Experts connects you with a local contractor for extraction and drying.",
     h1: "Flood Damage Cleanup in Houston",
     answer:
       "Flood damage cleanup is the professional removal of storm water — from hurricanes, tropical storms, bayou overflow, or extreme rainfall — from a Houston property, followed by drying, sanitizing, and restoration. Floodwater is treated as contaminated: your restoration contractor extracts it, removes what it ruined, and dries the structure to prevent mold.",
     intro: [
       "Houston knows floods. Harvey, Imelda, Beryl, and the unnamed downpours in between have taught the metro that flat topography and clay soil turn heavy rain into standing water, and that bayous — Buffalo, Brays, White Oak — overtop their banks with little warning. Slab-on-grade homes, which most of Houston is built on, take water straight across the floor.",
-      "Floodwater is never just water. Street and bayou runoff carries sewage, fuel, pesticides, and debris, which is why professionals treat it as contaminated from the first minute. BayouDry connects you with a local restoration contractor who extracts the water, removes flood-damaged materials, sanitizes what remains, and dries the structure in Houston's humid climate — where mold follows unfinished drying fast.",
+      "Floodwater is never just water. Street and bayou runoff carries sewage, fuel, pesticides, and debris, which is why professionals treat it as contaminated from the first minute. Flood Damages Experts connects you with a local restoration contractor who extracts the water, removes flood-damaged materials, sanitizes what remains, and dries the structure in Houston's humid climate — where mold follows unfinished drying fast.",
     ],
     signs: [
       {
@@ -224,7 +224,7 @@ export const services: Service[] = [
         a: "It depends on the water depth, contamination, and how much material must be removed. Your contractor assesses the damage and gives you a realistic sequence — extraction, drying, then rebuild.",
       },
     ],
-    related: ["emergency-water-extraction", "sewage-backup-cleanup", "structural-drying-dehumidification", "mold-remediation"],
+    related: ["storm-damage-cleanup", "basement-flood-cleanup", "emergency-water-extraction", "mold-remediation"],
     timelineOptions: TIMELINE_URGENT,
     photo: "/photos/flood-damage-cleanup.jpg",
     updated: "2026-10-13",
@@ -242,7 +242,7 @@ export const services: Service[] = [
       "Sewage backup cleanup is the professional remediation of black water — Category 3 water carrying bacteria and pathogens — after a drain backup, toilet overflow, or storm-driven sewer intrusion. Your restoration contractor extracts the sewage, removes contaminated materials, disinfects, and dries the structure.",
     intro: [
       "Houston's heavy downpours can overwhelm municipal sewer lines and push sewage into low-lying homes, especially in older neighborhoods like the Heights and Montrose where clay pipes and root intrusion are common. Shifting clay soil cracks lines over time, and one bad storm is all it takes for black water to come up through tubs, showers, and floor drains.",
-      "What comes up is not just dirty water — it is a genuine health hazard that contaminates everything porous it touches: carpet, drywall, insulation, and belongings. BayouDry connects you with a local restoration contractor who treats a backup like the hazard it is: extraction with professional equipment, removal of what cannot be restored, disinfection of what can, and structural drying so mold does not follow the sewage.",
+      "What comes up is not just dirty water — it is a genuine health hazard that contaminates everything porous it touches: carpet, drywall, insulation, and belongings. Flood Damages Experts connects you with a local restoration contractor who treats a backup like the hazard it is: extraction with professional equipment, removal of what cannot be restored, disinfection of what can, and structural drying so mold does not follow the sewage.",
     ],
     signs: [
       {
@@ -333,13 +333,13 @@ export const services: Service[] = [
     status: "PUBLISHED",
     seoTitle: "Burst Pipe Water Damage in Houston",
     metaDescription:
-      "Burst pipe water damage in Houston — a legacy of the 2021 freeze and aging plumbing. BayouDry connects you with a local contractor to stop the water.",
+      "Burst pipe water damage in Houston — a legacy of the 2021 freeze and aging plumbing. Flood Damages Experts connects you with a local contractor to stop the water.",
     h1: "Burst Pipe Water Damage in Houston",
     answer:
       "Burst pipe water damage is the flooding that follows when a supply pipe ruptures — releasing large volumes of water into walls, ceilings, and floors. In Houston, Winter Storm Uri in 2021 burst pipes across the metro; aging copper and galvanized lines, slab leaks, and attic pipes exposed to cold snaps still fail today. Your restoration contractor stops the water, extracts it, and dries the structure.",
     intro: [
       "Houston learned about burst pipes the hard way. When Winter Storm Uri knocked out power for days in February 2021, pipes in attics, exterior walls, and unheated garages froze and split across the metro — flooding homes from the Woodlands to Sugar Land. But freezes are not the only cause: aging galvanized lines in older homes, shifting clay soil stressing slab plumbing, and corroded supply lines fail year-round.",
-      "A burst pipe does its worst damage out of sight. Water races inside wall cavities, pools above ceilings, and wicks into framing long before it shows on a surface. BayouDry connects you with a local restoration contractor who stops the source, extracts standing and trapped water, opens and dries wall cavities, and verifies moisture levels before any rebuild — because rebuilding over wet framing just hides the next problem.",
+      "A burst pipe does its worst damage out of sight. Water races inside wall cavities, pools above ceilings, and wicks into framing long before it shows on a surface. Flood Damages Experts connects you with a local restoration contractor who stops the source, extracts standing and trapped water, opens and dries wall cavities, and verifies moisture levels before any rebuild — because rebuilding over wet framing just hides the next problem.",
     ],
     signs: [
       {
@@ -430,13 +430,13 @@ export const services: Service[] = [
     status: "PUBLISHED",
     seoTitle: "Structural Drying & Dehumidification in Houston",
     metaDescription:
-      "Structural drying and dehumidification in Houston to stop hidden moisture behind walls and under floors. BayouDry connects you with a local drying specialist.",
+      "Structural drying and dehumidification in Houston to stop hidden moisture behind walls and under floors. Flood Damages Experts connects you with a local drying specialist.",
     h1: "Structural Drying & Dehumidification in Houston",
     answer:
       "Structural drying and dehumidification is the controlled removal of moisture from a building's framing, subfloor, drywall, and concrete after water intrusion — using commercial air movers, dehumidifiers, and moisture meters. Surface water is only half the problem; your restoration contractor dries what you cannot see, because trapped moisture leads to mold, rot, and warped materials.",
     intro: [
       "In Houston's climate, air-drying is not a drying plan — it is a mold plan. Humid Gulf air keeps moisture locked inside wall cavities, under slab edges, and in framing long after surfaces feel dry to the touch. Water hides in the places you cannot see: inside walls, beneath flooring, above ceilings, and in the concrete slab itself.",
-      "Professional structural drying controls the three variables that actually remove moisture — airflow, temperature, and humidity — and verifies the result with meters, not guesswork. BayouDry connects you with a local water-damage specialist who maps the moisture, places commercial equipment to target it, and monitors daily until materials return to their dry standard.",
+      "Professional structural drying controls the three variables that actually remove moisture — airflow, temperature, and humidity — and verifies the result with meters, not guesswork. Flood Damages Experts connects you with a local water-damage specialist who maps the moisture, places commercial equipment to target it, and monitors daily until materials return to their dry standard.",
     ],
     signs: [
       {
@@ -527,13 +527,13 @@ export const services: Service[] = [
     status: "PUBLISHED",
     seoTitle: "Hardwood Floor Drying in Houston",
     metaDescription:
-      "Hardwood floor drying in Houston that saves cupped, buckled floors after leaks and floods. BayouDry connects you with a local restoration contractor.",
+      "Hardwood floor drying in Houston that saves cupped, buckled floors after leaks and floods. Flood Damages Experts connects you with a local restoration contractor.",
     h1: "Hardwood Floor Drying in Houston",
     answer:
       "Hardwood floor drying is the specialized process of saving water-damaged wood floors — cupped, crowned, or buckled planks — using drying mats, targeted dehumidification, and controlled conditions. Fast action matters: your restoration contractor can often dry hardwood in place, avoiding a full tear-out and replacement.",
     intro: [
       "Houston homes carry a lot of wood — oak and pine floors in older neighborhoods, engineered hardwood in newer builds — and wood moves with water. Planks cup when one side absorbs moisture, crown when the top dries faster than the bottom, and buckle when they swell hard enough to lift off the subfloor. A refrigerator line, a dishwasher leak, or a few inches of storm water is all it takes.",
-      "The difference between a saved floor and a replaced floor is usually speed and method. Specialty drying mats pull moisture from the wood evenly while dehumidifiers control the room, and the floor is given time to acclimate before anyone decides on refinishing. BayouDry connects you with a local restoration contractor who knows when hardwood can be saved in place — and tells you honestly when it cannot.",
+      "The difference between a saved floor and a replaced floor is usually speed and method. Specialty drying mats pull moisture from the wood evenly while dehumidifiers control the room, and the floor is given time to acclimate before anyone decides on refinishing. Flood Damages Experts connects you with a local restoration contractor who knows when hardwood can be saved in place — and tells you honestly when it cannot.",
     ],
     signs: [
       {
@@ -624,13 +624,13 @@ export const services: Service[] = [
     status: "PUBLISHED",
     seoTitle: "Moisture Detection & Inspection in Houston",
     metaDescription:
-      "Moisture detection and inspection in Houston finds hidden water behind walls and under slabs. BayouDry connects you with a local specialist for a full survey.",
+      "Moisture detection and inspection in Houston finds hidden water behind walls and under slabs. Flood Damages Experts connects you with a local specialist for a full survey.",
     h1: "Moisture Detection & Inspection in Houston",
     answer:
       "Moisture detection and inspection is a professional survey of your property using moisture meters, thermal imaging, and hygrometers to find water hiding behind walls, under floors, and above ceilings. Your restoration contractor maps exactly what is wet — so drying targets the real problem instead of guessing.",
     intro: [
       "The most expensive water damage in Houston is the kind nobody sees. A slow supply-line leak inside a wall, AC condensate soaking an attic, storm water wicking up through a slab edge — by the time a stain appears or a smell develops, the hidden damage is usually far larger than the visible sign. Materials feel dry to the touch long before they actually are.",
-      "A professional moisture inspection removes the guesswork. Thermal imaging cameras detect the temperature differences moisture creates, non-invasive meters read through surfaces, and pin meters confirm exact readings where it counts. BayouDry connects you with a local water-damage specialist who produces a moisture map of your property — what is wet, how wet, and what needs to happen next.",
+      "A professional moisture inspection removes the guesswork. Thermal imaging cameras detect the temperature differences moisture creates, non-invasive meters read through surfaces, and pin meters confirm exact readings where it counts. Flood Damages Experts connects you with a local water-damage specialist who produces a moisture map of your property — what is wet, how wet, and what needs to happen next.",
     ],
     signs: [
       {
@@ -721,13 +721,13 @@ export const services: Service[] = [
     status: "PUBLISHED",
     seoTitle: "Drywall & Ceiling Restoration in Houston",
     metaDescription:
-      "Drywall and ceiling restoration in Houston after leaks, floods, and storms. BayouDry connects you with a local contractor to rebuild damaged walls and ceilings.",
+      "Drywall and ceiling restoration in Houston after leaks, floods, and storms. Flood Damages Experts connects you with a local contractor to rebuild damaged walls and ceilings.",
     h1: "Drywall & Ceiling Restoration in Houston",
     answer:
       "Drywall and ceiling restoration is the removal and replacement of water-damaged drywall, insulation, and ceiling materials — then finishing and texturing to match. When water soaks drywall, it loses structural integrity and invites mold; your restoration contractor cuts out what is ruined, dries the cavity, and rebuilds.",
     intro: [
       "Water finds drywall from every direction in Houston. Roof leaks after hurricanes and hailstorms stain ceilings; burst pipes soak walls from the inside; upstairs bathroom leaks drip through to the rooms below; and clogged AC drain lines — one of the metro's most common water sources — overflow pans into attic ceilings. Drywall's paper facing and gypsum core absorb it all.",
-      "Saturated drywall cannot simply be dried back to strength — it crumbles, and its paper facing feeds mold. BayouDry connects you with a local restoration contractor who removes what is ruined, dries the cavity behind it, replaces insulation where needed, and rebuilds with texture matched to your existing walls — orange peel, knockdown, or smooth.",
+      "Saturated drywall cannot simply be dried back to strength — it crumbles, and its paper facing feeds mold. Flood Damages Experts connects you with a local restoration contractor who removes what is ruined, dries the cavity behind it, replaces insulation where needed, and rebuilds with texture matched to your existing walls — orange peel, knockdown, or smooth.",
     ],
     signs: [
       {

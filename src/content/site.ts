@@ -1,5 +1,5 @@
 /**
- * Site-wide facts for BayouDry Restoration.
+ * Site-wide facts for Flood Damages Experts.
  *
  * Env-driven per playbook A4: unset values fall back to safe placeholders
  * or are hidden. The temporary 555 phone number is FICTIONAL (555-01xx range)
@@ -15,7 +15,7 @@ export const site = {
   phoneDisplay: process.env.NEXT_PUBLIC_BUSINESS_PHONE || "(877) 221-0664",
   phoneE164: process.env.NEXT_PUBLIC_BUSINESS_PHONE_E164 || "+18772210664",
   email: process.env.NEXT_PUBLIC_BUSINESS_EMAIL || "contact@flooddamagesexperts.com",
-  hours: process.env.NEXT_PUBLIC_BUSINESS_HOURS || "24/7 Emergency Response",
+  hours: process.env.NEXT_PUBLIC_BUSINESS_HOURS || "",
   license: process.env.NEXT_PUBLIC_LICENSE_NUMBER || "",
   officeAddress: process.env.NEXT_PUBLIC_OFFICE_ADDRESS || "",
   emergency247: process.env.NEXT_PUBLIC_EMERGENCY_24_7 === "true",

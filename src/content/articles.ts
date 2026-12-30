@@ -1,10 +1,10 @@
 import type { Article } from "./types";
 
 /**
- * Informational guides for BayouDry Restoration (Houston, TX).
- * Call-brand rules: BayouDry connects homeowners with independent local
+ * Informational guides for Flood Damages Experts (Houston, TX).
+ * Call-brand rules: Flood Damages Experts connects homeowners with independent local
  * restoration contractors. The contractor does the work, sets the price,
- * and takes payment — BayouDry does none of those. Never "our technicians",
+ * and takes payment — Flood Damages Experts does none of those. Never "our technicians",
  * "our crews", or "our trucks". Cost content explains factors only — no
  * dollar figures. Insurance content explains documentation, never promises
  * coverage. Mold content covers process only, never health diagnoses.
@@ -15,7 +15,7 @@ export const articles: Article[] = [
     title: "What to Do When Your House Floods: The First 30 Minutes",
     category: "first-steps",
     status: "PUBLISHED",
-    seoTitle: "What to Do When Your House Floods: First Steps | BayouDry",
+    seoTitle: "What to Do When Your House Floods: First Steps",
     metaDescription:
       "Flooded home? Safety first: shut off water and power, stop the source, document damage, and call a restoration contractor. The first 30 minutes, step by step.",
     answer:
@@ -61,7 +61,7 @@ export const articles: Article[] = [
         heading: "Call your insurer and a restoration contractor",
         body: [
           "Call your homeowners insurance carrier promptly to report the loss. Ask what documentation they need, whether emergency mitigation is expected, and how to submit the claim. Most policies want quick reporting, and acting fast protects your position — our insurance guide walks through the questions to ask your adjuster.",
-          "Then call a water-damage restoration contractor. BayouDry connects you with independent local restoration contractors in the Houston area — the contractor who takes your job does the extraction, drying, and repair work and sets the price. When you call, describe the water source, how much of the home is affected, and whether it is clean water, gray water, or sewage.",
+          "Then call a water-damage restoration contractor. Flood Damages Experts connects you with independent local restoration contractors in the Houston area — the contractor who takes your job does the extraction, drying, and repair work and sets the price. When you call, describe the water source, how much of the home is affected, and whether it is clean water, gray water, or sewage.",
           "Start both calls the same day the damage happens. Drying that begins within the first day gives you the best shot at preventing mold growth and secondary damage to drywall, subflooring, and framing — materials that cannot be fully dried once they are saturated often must be removed and replaced.",
         ],
       },
@@ -110,7 +110,7 @@ export const articles: Article[] = [
     title: "Does Homeowners Insurance Cover Water Damage?",
     category: "insurance",
     status: "PUBLISHED",
-    seoTitle: "Does Homeowners Insurance Cover Water Damage? | BayouDry",
+    seoTitle: "Does Homeowners Insurance Cover Water Damage?",
     metaDescription:
       "Insurance covers sudden water damage — like burst pipes — but not gradual leaks or rising floodwater. How claims, documentation, and adjusters actually work.",
     answer:
@@ -165,7 +165,7 @@ export const articles: Article[] = [
         body: [
           "A denial is not the end of the story. Ask for the denial in writing with the specific policy language cited, then read that section of your policy yourself. Denials are sometimes based on a misunderstanding of the facts — for example, an adjuster assuming a leak was gradual when it was actually sudden.",
           "You can supplement the record: contractor reports showing the source was sudden, maintenance records showing the area was in good condition, or a second opinion from another contractor. If you believe the denial is wrong, your state insurance department can explain your appeal options.",
-          "BayouDry does not decide coverage or influence your carrier — coverage is strictly between you and your insurer. What your independent contractor can do is document the damage thoroughly and explain the work in terms adjusters recognize, which helps you present the strongest possible claim.",
+          "Flood Damages Experts does not decide coverage or influence your carrier — coverage is strictly between you and your insurer. What your independent contractor can do is document the damage thoroughly and explain the work in terms adjusters recognize, which helps you present the strongest possible claim.",
         ],
       },
     ],
@@ -189,9 +189,9 @@ export const articles: Article[] = [
       "drywall-ceiling-restoration",
     ],
     relatedArticles: [
+      "flood-insurance-nfip-explained",
       "water-damage-restoration-cost-factors",
       "water-damage-restoration-process",
-      "sewage-backup-health-risks",
     ],
     editorialNote:
       "General information about insurance claims, not legal or coverage advice; policy terms vary and only the policyholder's carrier determines coverage.",
@@ -205,7 +205,7 @@ export const articles: Article[] = [
     title: "The Water Damage Restoration Process, Step by Step",
     category: "process",
     status: "PUBLISHED",
-    seoTitle: "Water Damage Restoration Process Step by Step | BayouDry",
+    seoTitle: "Water Damage Restoration Process Step by Step",
     metaDescription:
       "What happens after water damage: inspection, extraction, drying, cleaning, and restoration. Each phase of the process explained in order.",
     answer:
@@ -294,7 +294,7 @@ export const articles: Article[] = [
     title: "Water Damage Restoration Cost Factors",
     category: "cost",
     status: "PUBLISHED",
-    seoTitle: "Water Damage Restoration Cost Factors | BayouDry",
+    seoTitle: "Water Damage Restoration Cost Factors",
     metaDescription:
       "No two water damage jobs cost the same. Water category, area size, materials, equipment time, and rebuild scope — the factors that shape every quote.",
     answer:
@@ -342,7 +342,7 @@ export const articles: Article[] = [
         body: [
           "Get at least two or three written estimates, and compare them line by line rather than by the bottom number. One quote may look cheaper because it skips the moisture mapping, the antimicrobial treatment, or the rebuild — which makes it incomplete, not cheaper.",
           "Every estimate should show the scope in phases: inspection, extraction, drying, cleaning, and rebuild, each with its own lines. Ask what is excluded: texture matching, painting, flooring transitions, permits. Surprises live in the exclusions.",
-          "BayouDry does not set prices — the independent contractor who takes your job does, and you pay them directly. Never accept a firm price from a description alone; a legitimate quote follows an on-site inspection.",
+          "Flood Damages Experts does not set prices — the independent contractor who takes your job does, and you pay them directly. Never accept a firm price from a description alone; a legitimate quote follows an on-site inspection.",
         ],
         list: [
           "Get two or three written estimates and compare line items",
@@ -372,9 +372,9 @@ export const articles: Article[] = [
       "hardwood-floor-drying",
     ],
     relatedArticles: [
+      "basement-flooding-cleanup-cost-factors",
       "does-homeowners-insurance-cover-water-damage",
       "water-damage-restoration-process",
-      "how-to-choose-a-water-damage-restoration-company",
     ],
     editorialNote:
       "Cost factors only — no pricing figures, ranges, or estimates are given.",
@@ -439,11 +439,11 @@ export const articles: Article[] = [
         ],
       },
       {
-        heading: "How BayouDry fits in",
+        heading: "How Flood Damages Experts fits in",
         body: [
-          "BayouDry is a connection service, not a restoration company. We match you with an independent local restoration contractor in the Houston area who can handle your situation. That contractor does the work, sets the price, and takes payment — not BayouDry.",
+          "Flood Damages Experts is a connection service, not a restoration company. We match you with an independent local restoration contractor in the Houston area who can handle your situation. That contractor does the work, sets the price, and takes payment — not Flood Damages Experts.",
           "When you request help, describe the situation plainly: the water source, how much of the home is affected, and any urgency. We pass those details to the contractor so the first conversation starts with the right context.",
-          "You still choose. Ask the contractor the questions in this guide, compare with another company if you want, and approve the written estimate before anything begins. BayouDry's role is to get you to a qualified contractor fast — the hiring decision is yours.",
+          "You still choose. Ask the contractor the questions in this guide, compare with another company if you want, and approve the written estimate before anything begins. Flood Damages Experts's role is to get you to a qualified contractor fast — the hiring decision is yours.",
         ],
       },
     ],

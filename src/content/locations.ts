@@ -1,9 +1,9 @@
 /**
- * Location content for BayouDry Restoration (Houston, TX).
+ * Location content for Flood Damages Experts (Houston, TX).
  * First 8 of 16 cities live here; the rest + city/service cross-content are in locationsMore.ts.
- * Business rule: BayouDry is a call brand for LeadSmart buyers. BayouDry connects
+ * Business rule: Flood Damages Experts is a call brand for LeadSmart buyers. Flood Damages Experts connects
  * homeowners with independent local restoration contractors. Copy never claims
- * BayouDry's own crews, technicians, trucks, licenses, offices, reviews, or response times.
+ * Flood Damages Experts's own crews, technicians, trucks, licenses, offices, reviews, or response times.
  * No prices, no invented facts.
  */
 import type { City, StateInfo } from "./types";

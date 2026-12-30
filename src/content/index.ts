@@ -11,7 +11,11 @@ import { serviceCategories, services } from "./services";
 import { moreServices } from "./servicesMore";
 import { cities, regions, stateInfos, cityLabel } from "./locations";
 import { moreCities, cityServices } from "./locationsMore";
-import { bulkCities, bulkStateInfos } from "./citiesBulk";
+import {
+  bulkCities as rawBulkCities,
+  bulkStateInfos as rawBulkStateInfos,
+} from "./citiesBulk";
+
 import { articles } from "./articles";
 import { moreArticles } from "./articlesMore";
 import { problems } from "./problems";
@@ -20,6 +24,23 @@ import { reviews } from "./reviews";
 import { beforeAfters } from "./beforeAfter";
 import { landingPages } from "./landingPages";
 import { contentDates } from "./dates";
+
+/**
+ * citiesBulk.ts is generated data (scripts/gen-bulk-cities.py) whose copy
+ * still carries the old brand in each city's intro and each state
+ * intro. Normalize at the import boundary so no page renders the old brand;
+ * the generator script is fixed too, so a regeneration stays clean.
+ */
+const debrand = (s: string) =>
+  s.replace(/BayouDry Restoration/g, "Flood Damages Experts").replace(/BayouDry/g, "Flood Damages Experts");
+const bulkCities: City[] = rawBulkCities.map((c) => ({
+  ...c,
+  intro: c.intro.map(debrand),
+}));
+const bulkStateInfos = rawBulkStateInfos.map((s) => ({
+  ...s,
+  intro: s.intro.map(debrand),
+}));
 
 export {
   serviceCategories,
@@ -33,7 +54,8 @@ export {
   landingPages,
   contentDates,
 };
-export { bulkCities, bulkStateInfos, bulkLabel, isBulkCity } from "./citiesBulk";
+export { bulkCities, bulkStateInfos };
+export { bulkLabel, isBulkCity } from "./citiesBulk";
 
 export const allServices: Service[] = [...services, ...moreServices];
 /** Hand-written deep city pages (Houston). */

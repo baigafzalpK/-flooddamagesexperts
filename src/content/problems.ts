@@ -1,7 +1,7 @@
 import type { Problem } from "./types";
 
 /**
- * Homepage symptom finder for BayouDry Restoration: plain-words symptom ->
+ * Homepage symptom finder for Flood Damages Experts: plain-words symptom ->
  * likely cause -> the service that handles it and the guide that explains it.
  * guideSlug values reference articles.ts / articlesMore.ts.
  * Call-brand language throughout; the independent contractor does the work.
