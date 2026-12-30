@@ -125,7 +125,7 @@ export default function HomePage() {
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400"></span>
               </span>
-              24/7 Live Emergency Dispatch Active · 1,200+ Cities Covered
+              Independent restoration contractors · 1,200+ Cities Covered
             </div>
             <p className="eyebrow-light">Emergency Response</p>
             <h1 className="mt-3 font-serif text-4xl font-semibold text-white text-balance sm:text-5xl">
@@ -147,10 +147,10 @@ export default function HomePage() {
             </div>
             <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-medium text-white/80">
               <span className="inline-flex items-center gap-1.5">
-                <IconClock className="h-4 w-4 text-coral" /> &lt; 60 Min Dispatch
+                <IconClock className="h-4 w-4 text-coral" /> Request help any time
               </span>
               <span className="inline-flex items-center gap-1.5">
-                <IconShield className="h-4 w-4 text-coral" /> Direct Insurance Billing
+                <IconShield className="h-4 w-4 text-coral" /> Insurance documentation help
               </span>
               <span className="inline-flex items-center gap-1.5">
                 <IconMapPin className="h-4 w-4 text-coral" /> 1,200+ Cities Nationwide
@@ -337,7 +337,7 @@ export default function HomePage() {
                 1,200+ Popular Cities Across 43 States
               </h2>
               <p className="mt-2 max-w-2xl text-pine/75">
-                Local certified water mitigation specialists standing by 24/7.
+                Independent local restoration contractors serve these cities — each sets its own schedule and prices.
                 Click on any popular metropolitan city below or browse our complete 43-state directory.
               </p>
             </div>
@@ -357,7 +357,7 @@ export default function HomePage() {
                   <span className="block font-semibold text-pine group-hover:text-lagoon-deep">
                     {city.name}
                   </span>
-                  <span className="text-xs text-pine/50">{city.state} · 24/7 Active</span>
+                  <span className="text-xs text-pine/50">{city.state}</span>
                 </div>
                 <IconArrowRight className="h-4 w-4 text-pine/30 transition group-hover:translate-x-1 group-hover:text-lagoon-deep" />
               </Link>
