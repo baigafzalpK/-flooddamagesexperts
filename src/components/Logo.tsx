@@ -1,5 +1,5 @@
 /**
- * BayouDry wordmark — SVG text logo with a water-droplet mark.
+ * Flood Damages Experts wordmark — SVG text logo with a water-droplet mark.
  * Light variant for dark backgrounds via `light` prop.
  */
 export function Logo({
