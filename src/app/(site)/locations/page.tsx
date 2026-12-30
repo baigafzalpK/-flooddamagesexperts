@@ -56,8 +56,9 @@ export default function LocationsHubPage() {
             </h1>
             <p className="mt-4 max-w-xl text-lg text-white/85">
               Flood Damages Experts is a nationwide service-area brand: independent water-damage
-              restoration contractors cover these cities. No delay, fast dispatch — just vetted
-              specialists where you need them.
+              restoration contractors cover these cities. Each contractor is an
+              independent business that sets its own schedule and prices — you approve the
+              written plan before work begins.
             </p>
           </div>
           <div className="card p-6 sm:p-8">
