@@ -91,6 +91,28 @@ export function GuideTemplate({ article }: { article: Article }) {
                     ))}
                   </ul>
                 )}
+                {sec.table && (
+                  <div className="overflow-x-auto">
+                    <table>
+                      <thead>
+                        <tr>
+                          {sec.table.headers.map((h) => (
+                            <th key={h}>{h}</th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {sec.table.rows.map((row, ri) => (
+                          <tr key={ri}>
+                            {row.map((cell, ci) => (
+                              <td key={ci}>{cell}</td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
               </section>
             ))}
           </div>
@@ -114,10 +136,10 @@ export function GuideTemplate({ article }: { article: Article }) {
         <aside className="space-y-8">
           <div className="card p-6 lg:sticky lg:top-28">
             <h2 className="font-serif text-xl font-semibold text-pine">
-              {primaryService ? `Get ${primaryService.name.toLowerCase()} quoted` : "Get a free quote"}
+              {primaryService ? `Get ${primaryService.name.toLowerCase()} quoted` : "Request help"}
             </h2>
             <p className="mt-2 text-[15px] text-pine/70">
-              An independent licensed restoration contractor follows up with a clear written plan.
+              An independent restoration contractor follows up with a clear written plan and sets their own prices.
             </p>
             <Link
               href={routes.requestService({ service: primaryService?.slug })}

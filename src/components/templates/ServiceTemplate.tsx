@@ -73,7 +73,7 @@ export function ServiceTemplate({ service }: { service: Service }) {
                 Call {site.phoneDisplay}
               </a>
               <Link href={routes.requestService({ service: service.slug })} className="btn-outline-light">
-                Get a free quote
+                Request help
               </Link>
             </div>
             <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-[15px] text-white/80">
@@ -231,7 +231,7 @@ export function ServiceTemplate({ service }: { service: Service }) {
         {/* Sidebar */}
         <aside className="space-y-8">
           <div className="card p-6">
-            <h2 className="font-serif text-xl font-semibold text-pine">Get a free quote</h2>
+            <h2 className="font-serif text-xl font-semibold text-pine">Request help</h2>
             <p className="mt-2 text-[15px] text-pine/70">
               Two minutes. An independent restoration contractor follows up with a clear written plan.
             </p>
