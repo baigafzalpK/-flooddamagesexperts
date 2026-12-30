@@ -1,6 +1,6 @@
 /**
  * pageMeta(): unique title, description, canonical, robots, OG/Twitter.
- * Title appends " | BayouDry Restoration" unless it would exceed ~62 chars.
+ * Title appends " | Flood Damages Experts" unless it would exceed ~62 chars.
  */
 import { site } from "@/content/site";
 

@@ -20,23 +20,23 @@ export interface OgCard {
 
 export function ogCardFor(key: string): OgCard {
   const fallback: OgCard = {
-    eyebrow: "BayouDry Restoration",
+    eyebrow: "Flood Damages Experts",
     title: "Houston Water Damage Restoration",
     area: "Greater Houston, TX",
   };
   if (key === "home") return fallback;
   if (key === "services")
-    return { eyebrow: "BayouDry Restoration", title: "Restoration Services", area: "Greater Houston, TX" };
+    return { eyebrow: "Flood Damages Experts", title: "Restoration Services", area: "Greater Houston, TX" };
   if (key === "locations")
-    return { eyebrow: "BayouDry Restoration", title: "Service Areas", area: "16 Greater Houston cities" };
+    return { eyebrow: "Flood Damages Experts", title: "Service Areas", area: "16 Greater Houston cities" };
   if (key === "resources")
-    return { eyebrow: "BayouDry Restoration", title: "Restoration Guides", area: "Plain-English how-tos" };
+    return { eyebrow: "Flood Damages Experts", title: "Restoration Guides", area: "Plain-English how-tos" };
   if (key === "about")
-    return { eyebrow: "BayouDry Restoration", title: "How BayouDry Works", area: "Greater Houston, TX" };
+    return { eyebrow: "Flood Damages Experts", title: "How Flood Damages Experts Works", area: "Greater Houston, TX" };
   if (key === "contact")
-    return { eyebrow: "BayouDry Restoration", title: "Request Fast Help", area: "Greater Houston, TX" };
+    return { eyebrow: "Flood Damages Experts", title: "Request Fast Help", area: "Greater Houston, TX" };
   if (key === "faq")
-    return { eyebrow: "BayouDry Restoration", title: "Common Questions", area: "BayouDry Restoration" };
+    return { eyebrow: "Flood Damages Experts", title: "Common Questions", area: "Flood Damages Experts" };
 
   if (key.startsWith("service-")) {
     const s = getService(key.slice(8));
@@ -55,10 +55,10 @@ export function ogCardFor(key: string): OgCard {
     }
   }
   if (key === "city-bulk")
-    return { eyebrow: "Water Damage Restoration", title: "BayouDry Restoration", area: "600+ Texas cities" };
+    return { eyebrow: "Water Damage Restoration", title: "Flood Damages Experts", area: "600+ Texas cities" };
   if (key.startsWith("state-")) {
     const s = allStateInfos.find((i) => i.slug === key.slice(6));
-    if (s) return { eyebrow: "Water Damage Restoration", title: `Water Damage Restoration in ${s.name}`, area: "BayouDry Restoration" };
+    if (s) return { eyebrow: "Water Damage Restoration", title: `Water Damage Restoration in ${s.name}`, area: "Flood Damages Experts" };
   }
   if (key.startsWith("city-")) {
     const c = getCity(key.slice(5));
@@ -66,7 +66,7 @@ export function ogCardFor(key: string): OgCard {
   }
   if (key.startsWith("guide-")) {
     const a = getArticle(key.slice(6));
-    if (a) return { eyebrow: a.category, title: a.title, area: "BayouDry Restoration guides" };
+    if (a) return { eyebrow: a.category, title: a.title, area: "Flood Damages Experts guides" };
   }
   return fallback;
 }
