@@ -1,4 +1,4 @@
-# Photo credits — BayouDry Restoration
+# Photo credits — Flood Damages Experts
 
 All photos below are real licensed stock photography (no AI-generated
 imagery). Source: **Unsplash** (https://unsplash.com) under the free
@@ -34,5 +34,5 @@ photos and AI-looking renders found during sourcing were excluded.
 The before/after sliders are **illustrative example pairs**: the two photos
 in each pair show representative stages (standing water vs. extracted,
 severe damage vs. typical staining, wet floor vs. drying in progress).
-They are stock photos, not photographs of BayouDry jobs, and are labeled
+They are stock photos, not photographs of Flood Damages Experts jobs, and are labeled
 as such wherever they appear. Never present them as "our work."
