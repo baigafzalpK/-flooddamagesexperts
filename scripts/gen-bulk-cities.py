@@ -118,7 +118,7 @@ def main():
         )
         intro2 = (
             f"When water gets in — a burst pipe, a room flooded after a Gulf storm, a leaking "
-            f"water heater — BayouDry connects you with an independent local restoration "
+            f"water heater — Flood Damages Experts connects you with an independent local restoration "
             f"contractor who serves the {city} area: fast on extraction, thorough on drying, "
             f"and clear about the plan in writing before any work begins."
         )
@@ -155,7 +155,7 @@ def main():
         )
         intro2 = (
             f"When water gets in — a burst pipe, a flooded room after a storm, a leaking "
-            f"water heater — BayouDry connects you with an independent local restoration "
+            f"water heater — Flood Damages Experts connects you with an independent local restoration "
             f"contractor who serves the {city} area: fast on extraction, thorough on drying, "
             f"and clear about the plan in writing before any work begins."
         )
@@ -243,7 +243,7 @@ def main():
             f'    abbr: "{abbr}",\n'
             "    intro: [\n"
             f'      "Water damage doesn\'t care about state lines. In {ts_str(name)}, coverage data shows restoration contractors serving {z:,} ZIP codes across {n} cities — from burst pipes in winter to storm flooding in the warmer months.",\n'
-            f'      "BayouDry started in Houston, where Gulf storms and clay soil make water damage a way of life — and the same playbook works anywhere: extract fast, dry thoroughly, document everything, and get the plan in writing before work begins. Request help and we\'ll connect you with an independent local restoration contractor who serves your area.",\n'
+            f'      "Flood Damages Experts connects homeowners nationwide, and the same playbook works anywhere: extract fast, dry thoroughly, document everything, and get the plan in writing before work begins. Request help and we\'ll connect you with an independent local restoration contractor who serves your area.",\n'
             "    ],\n"
             "    details: {\n"
             f'      housing: "Housing stock varies across {ts_str(name)} — newer slab-on-grade subdivisions, older homes with aging supply lines, and everything in between. Water finds the weak points: appliance hoses, water heaters, roof valleys, and foundation drainage. Local contractors read these patterns house by house.",\n'
