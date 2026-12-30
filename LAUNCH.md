@@ -1,8 +1,8 @@
-# Launch Checklist — BayouDry Restoration
+# Launch Checklist — Flood Damages Experts
 
 ## Brand & domain
-- [ ] Purchase `bayoudry.com` (RDAP 404/unregistered on 2026-10-13 — not yet bought)
-- [ ] USPTO Class 37 + Texas entity search for "BayouDry Restoration"
+- [x] Domain `flooddamagesexperts.com` live (Cloudflare Worker, apex canonical)
+- [ ] USPTO Class 37 + Texas entity search for "Flood Damages Experts"
 - [ ] DNS → hosting, HTTPS, apex canonical, www → apex 308
 
 ## Lead delivery
@@ -13,9 +13,9 @@
 
 ## Legal & compliance
 - [ ] Legal review of Privacy / Terms / SMS consent wording
-- [ ] Referral-brand disclosure stays accurate everywhere: BayouDry connects
+- [ ] Referral-brand disclosure stays accurate everywhere: Flood Damages Experts connects
       property owners with independent restoration contractors — never claim
-      BayouDry owns crews, trucks, licenses, or completed jobs
+      Flood Damages Experts owns crews, trucks, licenses, or completed jobs
 - [ ] Reviews: only real, verified reviews — never fabricate
 - [ ] Cost content covers factors only, never dollar figures
 

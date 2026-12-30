@@ -17,7 +17,7 @@
     "typescript": "^5.6.0",
     "wrangler": "^4.151.3"
   },
-  "name": "bayoudry-water-damage",
+  "name": "flood-damages-experts-water-damage",
   "private": true,
   "scripts": {
     "audit:seo": "node scripts/seo-audit.mjs",

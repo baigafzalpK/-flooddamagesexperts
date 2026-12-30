@@ -1,4 +1,4 @@
-# Deploying BayouDry Restoration
+# Deploying Flood Damages Experts
 
 This site is a Next.js app with a small Node server. The lead-capture API
 (`/api/lead`), social share images (`/og/*`), and sitemaps all run
@@ -12,14 +12,14 @@ server-side — so deploy it to a **Node host, not a static-only host**.
    Framework preset: **Next.js** (auto-detected). No build settings to change.
 3. Add environment variables (Project → Settings → Environment Variables).
    At minimum:
-   - `NEXT_PUBLIC_SITE_URL` = `https://bayoudry.com`
+   - `NEXT_PUBLIC_SITE_URL` = `https://flooddamagesexperts.com`
    - `NEXT_PUBLIC_BUSINESS_PHONE` / `NEXT_PUBLIC_BUSINESS_PHONE_E164` = the
      LeadSmart number (replaces the temporary `(713) 555-0148`)
    - `LEAD_WEBHOOK_URL` + `LEAD_WEBHOOK_SECRET` = where leads get delivered
    - `NEXT_PUBLIC_GTM_ID` = your Google Tag Manager ID
    - `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` / `NEXT_PUBLIC_BING_SITE_VERIFICATION`
 4. Deploy. Then add your domain: Project → Settings → Domains →
-   `bayoudry.com` (+ `www`). Point DNS at Vercel when prompted.
+   `flooddamagesexperts.com` (+ `www`). Point DNS at Vercel when prompted.
    HTTPS is automatic.
 
 ## Option B — Netlify
@@ -46,7 +46,7 @@ to keep it running. Security headers and redirects are already configured in
 
 These still need a human (full list in `LAUNCH.md`):
 
-- [ ] Buy `bayoudry.com` and point DNS to your host (RDAP 404/unregistered
+- [ ] Buy `flooddamagesexperts.com` and point DNS to your host (RDAP 404/unregistered
       as of 2026-10-13 — do this first)
 - [ ] Replace the `(713) 555-0148` placeholder with the LeadSmart number
 - [ ] Set `LEAD_WEBHOOK_URL`/`LEAD_WEBHOOK_SECRET` and test a live lead
@@ -66,7 +66,7 @@ These still need a human (full list in `LAUNCH.md`):
   6 interactive before/after sliders (honestly labeled as illustrative stock
   examples), full-bleed image band, 2 licensed stock videos with play/pause
   controls, interactive emergency checklist
-- Videos page (`/videos/`): 7 short BayouDry videos — 30s brand video + six
+- Videos page (`/videos/`): 7 short Flood Damages Experts videos — 30s brand video + six
   20s tips/explainers, branded title cards + baked end cards, in the header
   nav and footer
 - Lead system: validated form + HMAC-signed webhook API (`/api/lead`)

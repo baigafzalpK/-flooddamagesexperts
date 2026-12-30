@@ -64,7 +64,28 @@ const nextConfig: NextConfig = {
     ];
   },
   async redirects() {
-    return redirects;
+    return [
+      {
+        // Canonical host is the apex: www -> apex (308).
+        source: "/:path*",
+        has: [{ type: "host", value: "www.flooddamagesexperts.com" }],
+        destination: "https://flooddamagesexperts.com/:path*",
+        permanent: true,
+      },
+      {
+        // http -> https on the apex (fires when the edge forwards the
+        // original protocol; Cloudflare "Always Use HTTPS" is the belt
+        // to this suspenders — see CHANGES.md).
+        source: "/:path*",
+        has: [
+          { type: "host", value: "flooddamagesexperts.com" },
+          { type: "header", key: "x-forwarded-proto", value: "http" },
+        ],
+        destination: "https://flooddamagesexperts.com/:path*",
+        permanent: true,
+      },
+      ...redirects,
+    ];
   },
 };
 
